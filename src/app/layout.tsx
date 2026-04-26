@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
-import ChatAgent from "@/components/ChatAgent";
 import "./globals.css";
+import ChatAgent from "@/components/ChatAgent";
 
 const geistSans = localFont({
   src: "./fonts/GeistSans.woff2",
