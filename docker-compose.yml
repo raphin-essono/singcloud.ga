@@ -1,0 +1,12 @@
+services:
+  singcloud:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: singcloud-web
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3005:3000"
+    environment:
+      - NODE_ENV=production
+      - HOSTNAME=0.0.0.0
